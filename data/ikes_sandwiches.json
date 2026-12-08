@@ -1,7 +1,7 @@
 {
  "source": "Ike's Love & Sandwiches online ordering menus (all 116 US locations)",
  "pulled": "2026-07-31",
- "total": 959,
+ "total": 962,
  "protein_groups": [
   "Halal chicken",
   "Fried chicken",
@@ -31,14 +31,14 @@
   "Turkey": 93,
   "Roast beef": 46,
   "Steak & beef": 84,
-  "Pastrami": 40,
+  "Pastrami": 41,
   "Ham": 29,
   "Salami": 9,
   "Meatball": 28,
   "Bacon": 18,
   "Seafood": 23,
   "Sausage / hot link": 11,
-  "Vegan - chicken": 146,
+  "Vegan - chicken": 148,
   "Vegan - turkey": 69,
   "Vegan - steak": 30,
   "Vegan - meatball": 34,
@@ -8386,8 +8386,41 @@
    "exclusive_location": "St. George (Bluff St), UT",
    "note": "Seen on the St. George, UT (806 N Bluff St) DoorDash menu (fetched Nov 2026); labeled 'Bluff Street Exclusive'; not in the July 2026 store-menu pull.",
    "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-24409228"
+  },
+  {
+   "number": "3333",
+   "name": "LA FUFU",
+   "protein_group": "Vegan - chicken",
+   "ingredients": "Vegan Fried Chicken, Yellow BBQ Sauce, Classic BBQ Sauce, Orange Glaze, Real Honey, Voodoo Chips, Pepper Jack",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Vegan version of Michael Clifford's SIDEQUEST (#1337); launched Jul 29, 2025 at all locations per Ike's press release; not in the July 2026 store-menu pull.",
+   "source": "https://rss.globenewswire.com/news-release/2025/07/28/3122567/0/en/Ike-s-Love-Sandwiches-Teams-Up-with-Michael-Clifford-for-SIDEQUEST-A-New-Sandwich-Banger-Inspired-by-His-Solo-Debut.html"
+  },
+  {
+   "number": "447",
+   "name": "DORIS DAY",
+   "protein_group": "Vegan - chicken",
+   "ingredients": "Vegan Chicken, Honey Mustard, Pepper Jack",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Labeled '(vegas native)' on a Las Vegas-area DoorDash menu (fetched Dec 2026); not in the July 2026 store-menu pull.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-1805688"
+  },
+  {
+   "number": "737",
+   "name": "DO YOU WANT TO BUILD A SNOWMAN?",
+   "protein_group": "Pastrami",
+   "ingredients": "Pastrami, Vegan Cheese, Avocado, Honey Mustard, Real Honey",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Seasonal-looking item on Ike's DoorDash menus (Pleasanton, Los Angeles; fetched Dec 2026); not in the July 2026 store-menu pull.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-24019295"
   }
  ],
  "exclusive_count": 542,
- "updated": "2026-11-25"
+ "updated": "2026-12-08"
 }

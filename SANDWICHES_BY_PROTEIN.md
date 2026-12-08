@@ -1,6 +1,6 @@
 # Ike's sandwiches, by protein
 
-All 959 named sandwiches pulled from Ike's online ordering menus across all US locations (2026-07-31), grouped by the meat or plant protein that leads each build. 📍 marks location exclusives — sandwiches carried by exactly one store.
+All 962 named sandwiches pulled from Ike's online ordering menus across all US locations (2026-07-31), grouped by the meat or plant protein that leads each build. 📍 marks location exclusives — sandwiches carried by exactly one store.
 
 
 ## Halal chicken (105)
@@ -427,7 +427,7 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **#1002 HOLLYWOULD'S CHICO STATE CHEESESTEAK** — Steak, Red Razor Pesto, Grilled Mushrooms, Provolone  _(seen at Chico, CA; not in store-menu pull — [source](https://ikesloveandsandwiches.orderexperience.net/60902b6a95b701063f8b4582/menu))_
 - **#92 HOT DATE FOR HIRE** — Steak, Extra Dirty Sauce, Stuffed Jalapeno Poppers  _(historic menu, may be retired — [source](https://web.archive.org/web/20230208061529id_/https://menupages.com/ikes-love-sandwiches/302-n-san-fernando-blvd-burbank))_
 
-## Pastrami (40)
+## Pastrami (41)
 
 - **#2242 CAM BRINK** — Pastrami, Purple Slaw, Buffalo Wing Sauce, Zesty Orange Glaze, Wasabi Mayo, Avocado, American, Pepper Jack, Extra Dirty Sauce  _(core, 106 stores)_
 - **ULTIMATE FIGHTING FORREST - Created With Forrest Griffin** — Pastrami, Godfather Sauce, Wasabi Mayo, Red Pesto, Pepper Jack, Cheddar  _(core, 104 stores)_
@@ -469,6 +469,7 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **#916 YOLO (COUNTY) (Davis Exclusive)** — Pastrami, Ham, Ike's Aggie Sauce, American  _(📍 exclusive to Davis, CA)_
 - **ARROW** — Wagyu Pastrami, Purple Slaw, Pickle Havarti, Ike's New American Dressing, Dutch Crunch, Dirty Sauce  _(historic menu, may be retired — [source](https://rss.globenewswire.com/news-release/2023/08/01/2715934/0/en/Ike-s-Love-Sandwiches-Debuts-Two-New-Ultra-Luxury-Sandwiches-with-Wagyu-Pastrami-and-Vegan-Bulgogi.html))_
 - **#317 LUCKY CHARM** — Pastrami, jalapeno bacon, purple slaw, Swiss  _(seen on a menu page, not in store-menu pull — [source](https://www.allmenus.com/nv/las-vegas/602718-ikes-love-sandwiches/menu/))_
+- **#737 DO YOU WANT TO BUILD A SNOWMAN?** — Pastrami, Vegan Cheese, Avocado, Honey Mustard, Real Honey  _(seen on a menu/press page, not in store-menu pull — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-24019295))_
 
 ## Ham (29)
 
@@ -606,7 +607,7 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **Vampirate** — Patton's Hot Sausage, Garlic Cranberry, Stuffing, American  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
 - **#22 WILL THE THRILL** — Hot Link (Halal), Provolone  _(📍 exclusive to San Francisco (Mission Rock), CA)_
 
-## Vegan - chicken (146)
+## Vegan - chicken (148)
 
 - **#301 HANDSOME OWL** — Vegan Chicken, Teriyaki, Wasabi Mayo, Swiss  _(core, 113 stores)_
 - **#301 VEGAN HANDSOME OWL** — Vegan Chicken, Teriyaki, Wasabi Mayo, Vegan Cheese  _(core, 108 stores)_
@@ -754,6 +755,8 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **LANIĀKEA** — Vegan fried chicken, pineapple, teriyaki, cucumbers, provolone  _(historic menu, may be retired — [source](https://www.honolulumagazine.com/?p=45085))_
 - **#677 SILVER SLIPPER** — Vegan fried chicken, silver BBQ sauce, American  _(seen on a menu page, not in store-menu pull — [source](https://www.allmenus.com/nv/las-vegas/602718-ikes-love-sandwiches/menu/))_
 - **#749 KNIGHTS OF GOLD** — Vegan fried chicken, fab sauce, pepper jack  _(seen on a menu page, not in store-menu pull — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-1805688))_
+- **#3333 LA FUFU** — Vegan Fried Chicken, Yellow BBQ Sauce, Classic BBQ Sauce, Orange Glaze, Real Honey, Voodoo Chips, Pepper Jack  _(seen on a menu/press page, not in store-menu pull — [source](https://rss.globenewswire.com/news-release/2025/07/28/3122567/0/en/Ike-s-Love-Sandwiches-Teams-Up-with-Michael-Clifford-for-SIDEQUEST-A-New-Sandwich-Banger-Inspired-by-His-Solo-Debut.html))_
+- **#447 DORIS DAY** — Vegan Chicken, Honey Mustard, Pepper Jack  _(seen on a menu/press page, not in store-menu pull — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-1805688))_
 
 ## Vegan - turkey (69)
 
