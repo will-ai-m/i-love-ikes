@@ -1,6 +1,6 @@
 # Ike's sandwiches, by protein
 
-All 962 named sandwiches pulled from Ike's online ordering menus across all US locations (2026-07-31), grouped by the meat or plant protein that leads each build. 📍 marks location exclusives — sandwiches carried by exactly one store.
+All 970 named sandwiches pulled from Ike's online ordering menus across all US locations (2026-07-31), grouped by the meat or plant protein that leads each build. 📍 marks location exclusives — sandwiches carried by exactly one store.
 
 
 ## Halal chicken (105)
@@ -607,7 +607,7 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **Vampirate** — Patton's Hot Sausage, Garlic Cranberry, Stuffing, American  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
 - **#22 WILL THE THRILL** — Hot Link (Halal), Provolone  _(📍 exclusive to San Francisco (Mission Rock), CA)_
 
-## Vegan - chicken (148)
+## Vegan - chicken (150)
 
 - **#301 HANDSOME OWL** — Vegan Chicken, Teriyaki, Wasabi Mayo, Swiss  _(core, 113 stores)_
 - **#301 VEGAN HANDSOME OWL** — Vegan Chicken, Teriyaki, Wasabi Mayo, Vegan Cheese  _(core, 108 stores)_
@@ -757,6 +757,8 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **#749 KNIGHTS OF GOLD** — Vegan fried chicken, fab sauce, pepper jack  _(seen on a menu page, not in store-menu pull — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-1805688))_
 - **#3333 LA FUFU** — Vegan Fried Chicken, Yellow BBQ Sauce, Classic BBQ Sauce, Orange Glaze, Real Honey, Voodoo Chips, Pepper Jack  _(seen on a menu/press page, not in store-menu pull — [source](https://rss.globenewswire.com/news-release/2025/07/28/3122567/0/en/Ike-s-Love-Sandwiches-Teams-Up-with-Michael-Clifford-for-SIDEQUEST-A-New-Sandwich-Banger-Inspired-by-His-Solo-Debut.html))_
 - **#447 DORIS DAY** — Vegan Chicken, Honey Mustard, Pepper Jack  _(seen on a menu/press page, not in store-menu pull — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-1805688))_
+- **#246 JAMES & THE GIANT CHERRY** — Vegan Fried Chicken, Yellow BBQ Sauce, Cheddar  _(seen on a menu page, not in store-menu pull — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-1588493))_
+- **#246 VEGAN JAMES & THE GIANT CHERRY** — Vegan Fried Chicken, Yellow BBQ Sauce, Vegan Cheese  _(seen on a menu page, not in store-menu pull — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-1588493))_
 
 ## Vegan - turkey (69)
 
@@ -1028,3 +1030,14 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **#272 Yoshi's Super Island Eggplant Parm** — Breaded Eggplant, Mozzarella Sticks, Marinara  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
 - **#229 ZOIDBERG (Monterey Exclusive)** — Mushrooms, Ike's Red Pepper Pesto, Honey Mustard, Provolone  _(📍 exclusive to Monterey, CA)_
 - **#962 I'M THE BAD GUY (Chico Exclusive)** — Avocado, Red Razor Pesto, Cheddar  _(📍 exclusive to Chico, CA — [source](https://ikesloveandsandwiches.orderexperience.net/60902b6a95b701063f8b4582/menu))_
+
+## Unknown (ingredients not listed) (6)
+
+Named on Ike's menus or press releases, but no ingredient list was available, so the protein can't be determined.
+
+- **#492 REN MCCORMACK (LEHI EXCLUSIVE)** — _ingredients not listed_  _([source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-1808658))_
+- **#497 POP FISHER (LEHI EXCLUSIVE)** — _ingredients not listed_  _([source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-1808658))_
+- **CATCH FLIGHTS, NOT FEELINGS** — _ingredients not listed_  _([source](https://rss.globenewswire.com/news-release/2025/01/27/3015567/0/en/Ike-s-Love-Sandwiches-Introduces-Cupid-Dutch.html))_
+- **I CH CH CHOOSE YOU** — _ingredients not listed_  _([source](https://rss.globenewswire.com/news-release/2025/01/27/3015567/0/en/Ike-s-Love-Sandwiches-Introduces-Cupid-Dutch.html))_
+- **I'LL BE YOUR VALENTINE** — _ingredients not listed_  _([source](https://rss.globenewswire.com/news-release/2025/01/27/3015567/0/en/Ike-s-Love-Sandwiches-Introduces-Cupid-Dutch.html))_
+- **SINISTER** — _ingredients not listed_  _([source](https://rss.globenewswire.com/news-release/2025/10/01/3160042/0/en/Ike-s-Love-Sandwiches-is-Creepin-it-Real-with-the-Return-of-its-Phantom-Dutch.html))_

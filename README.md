@@ -2,17 +2,17 @@
 
 A near-complete catalog of every named sandwich sold by **Ike's Love & Sandwiches**, compiled by pulling the online ordering menu of **all 116 US locations** and merging them into one deduplicated list — organized by the meat (or plant protein) that leads each build.
 
-- **962** unique named sandwiches
+- **970** unique named sandwiches
 - **116** store menus merged
-- **542** location exclusives (carried by exactly one store, marked 📍)
-- **20** protein groups
+- **544** location exclusives (carried by exactly one store, marked 📍)
+- **21** protein groups
 - Pulled **2026-07-31**
 
 Ike's is famous for a menu that reportedly spans hundreds of combinations, but no single master list is published anywhere — the flagship website shows only ~30 items, and the rest live on individual store ordering pages (many of them regional or single-store exclusives). This repo reconstructs the full picture by scraping every location.
 
 ## Live site
 
-**→ [will-ai-m.github.io/i-love-ikes](https://will-ai-m.github.io/i-love-ikes/)** — an interactive, searchable catalog of all 962 sandwiches, filterable by protein group, diet (meat / vegan / vegetarian), and any ingredient. Built from the data below.
+**→ [will-ai-m.github.io/i-love-ikes](https://will-ai-m.github.io/i-love-ikes/)** — an interactive, searchable catalog of all 970 sandwiches, filterable by protein group, diet (meat / vegan / vegetarian), and any ingredient. Built from the data below.
 
 ## Files
 
@@ -52,17 +52,18 @@ Each sandwich record has:
 | Bacon | 18 | Bacon as the headline protein |
 | Seafood | 23 | Tuna, wild salmon burger, lobster salad |
 | Sausage / hot link | 11 | |
-| Vegan – chicken | 148 | Plant-based chicken (grilled & fried) |
+| Vegan – chicken | 150 | Plant-based chicken (grilled & fried) |
 | Vegan – turkey | 69 | |
 | Vegan – steak | 30 | Plant-based steak / brisket |
 | Vegan – meatball | 34 | |
 | Vegan – bacon | 18 | Veggie bacon |
 | Vegan – other | 10 | Vegan meatloaf, bulgogi, etc. |
 | Vegetarian (no meat) | 92 | Eggplant, mushrooms, cheese, avocado, etc. |
+| Unknown (ingredients not listed) | 6 | Named in menus/press with no ingredients |
 
 ## Method & caveats
 
-- **47 items** (Friendsgiving, The Dream Rotation, Munchie Melt, Mr. Irrelevant, Juicy Scoop, and the Escondido exclusives Friendly Tom and Quiet Hill, and Toonerville Trolley and The Bad Janet from a Danville menu page, and six Chico items from its live ordering menu; plus 29 historic or regional sandwiches from older menu pages and press — flagged `status: historic` or `unverified-current` in the JSON) were added 2026-11-24 (and 3 more on 2026-12-08: La Fufu, Doris Day, Do You Want To Build A Snowman?) from press/web sources rather than store menus, so they have no menu number or store count.
+- **55 items** (Friendsgiving, The Dream Rotation, Munchie Melt, Mr. Irrelevant, Juicy Scoop, and the Escondido exclusives Friendly Tom and Quiet Hill, and Toonerville Trolley and The Bad Janet from a Danville menu page, and six Chico items from its live ordering menu; plus 29 historic or regional sandwiches from older menu pages and press — flagged `status: historic` or `unverified-current` in the JSON) were added 2026-11-24 (and 11 more on 2026-12-08/09, including La Fufu, Doris Day, Do You Want To Build A Snowman?, Ren McCormack, Pop Fisher and four named-only Valentine's/Halloween items) from press/web sources rather than store menus, so they have no menu number or store count.
 - Source: Ike's online ordering menus (`oxb.pxsweb.com` / `orderexperience.net`), one menu API call per active location.
 - Items are deduplicated by name, with trivial spelling variants of the same name (typos, plurals, punctuation, added first names or subtitles) merged into one entry. The same sandwich number sometimes carries genuinely different names at different stores (school/team tie-ins), and those are kept as distinct entries.
 - **Protein grouping is derived** from each item's first-listed ingredient — multi-meat combos (e.g. Matt Cain: turkey + roast beef + salami) sit under their first-listed meat.

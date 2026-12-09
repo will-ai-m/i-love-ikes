@@ -1,7 +1,7 @@
 {
  "source": "Ike's Love & Sandwiches online ordering menus (all 116 US locations)",
  "pulled": "2026-07-31",
- "total": 962,
+ "total": 970,
  "protein_groups": [
   "Halal chicken",
   "Fried chicken",
@@ -22,7 +22,8 @@
   "Vegan - meatball",
   "Vegan - bacon",
   "Vegan - other",
-  "Vegetarian (no meat)"
+  "Vegetarian (no meat)",
+  "Unknown (ingredients not listed)"
  ],
  "group_counts": {
   "Halal chicken": 105,
@@ -38,13 +39,14 @@
   "Bacon": 18,
   "Seafood": 23,
   "Sausage / hot link": 11,
-  "Vegan - chicken": 148,
+  "Vegan - chicken": 150,
   "Vegan - turkey": 69,
   "Vegan - steak": 30,
   "Vegan - meatball": 34,
   "Vegan - bacon": 18,
   "Vegan - other": 10,
-  "Vegetarian (no meat)": 92
+  "Vegetarian (no meat)": 92,
+  "Unknown (ingredients not listed)": 6
  },
  "sandwiches": [
   {
@@ -8419,8 +8421,98 @@
    "status": "unverified-current",
    "note": "Seasonal-looking item on Ike's DoorDash menus (Pleasanton, Los Angeles; fetched Dec 2026); not in the July 2026 store-menu pull.",
    "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-24019295"
+  },
+  {
+   "number": "492",
+   "name": "REN MCCORMACK (LEHI EXCLUSIVE)",
+   "protein_group": "Unknown (ingredients not listed)",
+   "ingredients": "",
+   "locations_count": 1,
+   "exclusive": true,
+   "exclusive_location": "Lehi, UT",
+   "status": "unverified-current",
+   "note": "Listed on the Lehi, UT DoorDash menu (fetched Dec 2026) with no ingredient description; protein group unknown.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-1808658"
+  },
+  {
+   "number": "497",
+   "name": "POP FISHER (LEHI EXCLUSIVE)",
+   "protein_group": "Unknown (ingredients not listed)",
+   "ingredients": "",
+   "locations_count": 1,
+   "exclusive": true,
+   "exclusive_location": "Lehi, UT",
+   "status": "unverified-current",
+   "note": "Listed on the Lehi, UT DoorDash menu (fetched Dec 2026) with no ingredient description; protein group unknown.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-1808658"
+  },
+  {
+   "number": "",
+   "name": "CATCH FLIGHTS, NOT FEELINGS",
+   "protein_group": "Unknown (ingredients not listed)",
+   "ingredients": "",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Named in Ike's Jan 2025 Cupid Dutch Valentine's release (14 love-themed sandwiches); the release gives no ingredients or number.",
+   "source": "https://rss.globenewswire.com/news-release/2025/01/27/3015567/0/en/Ike-s-Love-Sandwiches-Introduces-Cupid-Dutch.html"
+  },
+  {
+   "number": "",
+   "name": "I CH CH CHOOSE YOU",
+   "protein_group": "Unknown (ingredients not listed)",
+   "ingredients": "",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Named in Ike's Jan 2025 Cupid Dutch Valentine's release; the release gives no ingredients or number.",
+   "source": "https://rss.globenewswire.com/news-release/2025/01/27/3015567/0/en/Ike-s-Love-Sandwiches-Introduces-Cupid-Dutch.html"
+  },
+  {
+   "number": "",
+   "name": "I'LL BE YOUR VALENTINE",
+   "protein_group": "Unknown (ingredients not listed)",
+   "ingredients": "",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Named in Ike's Jan 2025 Cupid Dutch Valentine's release; the release gives no ingredients or number.",
+   "source": "https://rss.globenewswire.com/news-release/2025/01/27/3015567/0/en/Ike-s-Love-Sandwiches-Introduces-Cupid-Dutch.html"
+  },
+  {
+   "number": "",
+   "name": "SINISTER",
+   "protein_group": "Unknown (ingredients not listed)",
+   "ingredients": "",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Named in Ike's Oct 2025 Phantom Dutch release as one of 18 Halloween sandwiches; the release gives no ingredients or number.",
+   "source": "https://rss.globenewswire.com/news-release/2025/10/01/3160042/0/en/Ike-s-Love-Sandwiches-is-Creepin-it-Real-with-the-Return-of-its-Phantom-Dutch.html"
+  },
+  {
+   "number": "246",
+   "name": "JAMES & THE GIANT CHERRY",
+   "protein_group": "Vegan - chicken",
+   "ingredients": "Vegan Fried Chicken, Yellow BBQ Sauce, Cheddar",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Listed under this name on Houston-area DoorDash (fetched Dec 2026) with the same build as #246 JAMES & THE GIANT PEACH; possibly a renamed or mislabeled duplicate.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-1588493"
+  },
+  {
+   "number": "246",
+   "name": "VEGAN JAMES & THE GIANT CHERRY",
+   "protein_group": "Vegan - chicken",
+   "ingredients": "Vegan Fried Chicken, Yellow BBQ Sauce, Vegan Cheese",
+   "locations_count": 0,
+   "exclusive": false,
+   "status": "unverified-current",
+   "note": "Same DoorDash listing; vegan-cheese variant. Possibly a renamed or mislabeled duplicate of VEGAN JAMES & THE GIANT PEACH.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-1588493"
   }
  ],
- "exclusive_count": 542,
- "updated": "2026-12-08"
+ "exclusive_count": 544,
+ "updated": "2026-12-09"
 }
