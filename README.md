@@ -4,7 +4,7 @@ A near-complete catalog of every named sandwich sold by **Ike's Love & Sandwiche
 
 - **970** unique named sandwiches
 - **116** store menus merged
-- **544** location exclusives (carried by exactly one store, marked 📍)
+- **540** location exclusives (carried by exactly one store, marked 📍)
 - **21** protein groups
 - Pulled **2026-07-31**
 

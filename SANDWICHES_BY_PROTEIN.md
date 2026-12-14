@@ -277,7 +277,7 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **#574 ROBIN HOOD (Westgate Exclusive)** — Turkey, Ham, Ike's Green Chile Aioli, Provolone  _(📍 exclusive to San Jose (Westgate), CA)_
 - **#89 SF GIANTS** — Turkey, Bacon, Avocado, Grilled Mushrooms, and Swiss Cheese. All sandwiches are served hot with dirty sauce  _(📍 exclusive to Santa  Rosa, CA)_
 - **#225 SKOGEE THE KAVEMAN** — Turkey, Bacon, Buffalo Wing Sauce, and Pepperjack. All sandwiches are served hot with dirty sauce  _(📍 exclusive to Santa  Rosa, CA)_
-- **Secret Santa** — Ham, Turkey, Stuffing, Honey, American  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
+- **#1224 SECRET SANTA** — Turkey, Ham, Stuffing, Real Honey, American  _(limited-time holiday sandwich on most store menus — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-396732))_
 - **#394 THE CONTESSA** — Turkey, Avocado, Honey Mustard, French Dressing, Cheddar  _(📍 exclusive to Burbank, CA)_
 - **#2502 THE MOY THE BETTER** — Turkey, Avocado, Mushrooms, Red Pesto, Ranch, Provolone  _(📍 exclusive to Long Beach, CA)_
 - **#471 The Boss** — Turkey, Buffalo Wing Sauce, Beer Battered Onion Rings, Cheddar, Provolone  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
@@ -590,7 +590,7 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **#128 SORRY CHARLIE** — Tuna, Provolone  _(📍 exclusive to Huntington Beach, CA)_
 - **#465 SQUARE ONE** — Tuna, Red Pesto, Cheddar  _(📍 exclusive to Huntington Beach, CA)_
 - **#613 STAND BY ME (Burbank Exclusive)** — Wild Salmon Burger, Ike's Wasabi Honey Mustard, Provolone  _(📍 exclusive to Burbank, CA)_
-- **That's Not Snowflake** — Tuna, Mozzarella Sticks, Avocado  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
+- **#384 THAT'S NOT SNOWFLAKE** — Tuna, Avocado, Mozzarella Sticks  _(limited-time holiday sandwich on most store menus — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-396732))_
 - **The Spotted Kitty** — Tuna, Avocado, Creamy Olive Tapenade, Pepper Jack  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
 
 ## Sausage / hot link (11)
@@ -798,13 +798,13 @@ Vegan option substitutes vegan mozzarella cheese and vegan di  _(📍 exclusive 
 - **#934 DAVID ROSE** — Vegan Turkey, Mack Sauce, American  _(📍 exclusive to Longmont, CO)_
 - **#642 DOOWOP (Bakersfield Marketplace Exclusive)** — Vegan Turkey, Ike's Mango Habanero Wing Sauce, American  _(📍 exclusive to Bakersfield Marketplace, CA)_
 - **#7680 ELLEN SCRIPPS (La Jolla Exclusive)** — Vegan Turkey, Veggie Bacon, Ike's Seuss Sauce, Pepper Jack  _(📍 exclusive to La Jolla, CA)_
-- **#448 Easter Bunny** — Vegan Turkey, Cranberry, Sriracha, Vegetarian Stuffing, Cheddar  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
+- **#448 EASTER BUNNY** — Vegan Turkey, Cranberry, Stuffing, Sriracha, Cheddar  _(limited-time holiday sandwich on most store menus — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-396732))_
 - **#1849 GRETA & GOLD (Arden Exclusive)** — Vegan Turkey, Ike's Sutter Slaw, Gouda  _(📍 exclusive to Sacramento (Arden), CA)_
 - **#656 HIGGINS (Sunset Valley Exclusive)** — Vegan Turkey, Ike's Flaming BBQ Sauce, Pepper Jack  _(📍 exclusive to Sunset Valley, TX)_
 - **#992 IGUANA (Downtown San Jose Exclusive)** — Vegan Turkey, Veggie Bacon, Ike's Hulk Sauce, Purple Slaw, Cheddar  _(📍 exclusive to San Jose Downtown, CA)_
 - **#456 JAVALE MCGEE** — Vegan Turkey, Wasabi Mayo, BBQ Sauce, Avocado  _(📍 exclusive to Reno, NV)_
 - **#514 JOHN DALY (Daly City Exclusive)** — Vegan Turkey, Ike's Madden Sauce, Purple Slaw, Provolone  _(📍 exclusive to Daly City, CA)_
-- **Mrs. Clause** — Vegan Turkey, Stuffing, Honey, American  _(📍 exclusive to Ike's Cafe (New Orleans), LA)_
+- **#1225 MRS. CLAUS** — Vegan Turkey, Stuffing, Real Honey, American  _(limited-time holiday sandwich on most store menus — [source](https://page-service.doordash.com/store/ikes-love-&-sandwiches-396732))_
 - **#655 ORANGEDALE (Scottsdale Exclusive)** — Vegan Turkey, Ike's Flower Sauce, Pepper Jack  _(📍 exclusive to Scottsdale, AZ)_
 - **#219 POCAHONTAS** — Vegan Turkey, Cranberry Sauce, Sriracha, Cheddar  _(📍 exclusive to Houston, TX)_
 - **#784 PRESTON'S DYNAMITE (FORT COLLINS EXCLUSIVE)** — Vegan Turkey, FoCo French, Avocado, Smoked Gouda  _(📍 exclusive to Fort Collins, CO)_

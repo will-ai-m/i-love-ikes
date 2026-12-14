@@ -7619,13 +7619,16 @@
    "exclusive_location": "Ike's Cafe (New Orleans), LA"
   },
   {
-   "number": "",
-   "name": "Secret Santa",
+   "number": "1224",
+   "name": "SECRET SANTA",
    "protein_group": "Turkey",
-   "ingredients": "Ham, Turkey, Stuffing, Honey, American",
-   "locations_count": 1,
-   "exclusive": true,
-   "exclusive_location": "Ike's Cafe (New Orleans), LA"
+   "ingredients": "Turkey, Ham, Stuffing, Real Honey, American",
+   "locations_count": 0,
+   "exclusive": false,
+   "limited_time": true,
+   "status": "unverified-current",
+   "note": "In the 8-item 'Holiday Sandwiches' category on 34 of 35 DoorDash store menus checked (CA, AZ, TX, NV, UT, CO; fetched Dec 2026), so a chain-wide seasonal item, not a New Orleans exclusive; not in the July 2026 store-menu pull.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-396732"
   },
   {
    "number": "",
@@ -7637,13 +7640,16 @@
    "exclusive_location": "Ike's Cafe (New Orleans), LA"
   },
   {
-   "number": "",
-   "name": "That's Not Snowflake",
+   "number": "384",
+   "name": "THAT'S NOT SNOWFLAKE",
    "protein_group": "Seafood",
-   "ingredients": "Tuna, Mozzarella Sticks, Avocado",
-   "locations_count": 1,
-   "exclusive": true,
-   "exclusive_location": "Ike's Cafe (New Orleans), LA"
+   "ingredients": "Tuna, Avocado, Mozzarella Sticks",
+   "locations_count": 0,
+   "exclusive": false,
+   "limited_time": true,
+   "status": "unverified-current",
+   "note": "In the 8-item 'Holiday Sandwiches' category on 34 of 35 DoorDash store menus checked (CA, AZ, TX, NV, UT, CO; fetched Dec 2026), so a chain-wide seasonal item, not a New Orleans exclusive; not in the July 2026 store-menu pull.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-396732"
   },
   {
    "number": "",
@@ -7683,21 +7689,27 @@
   },
   {
    "number": "448",
-   "name": "Easter Bunny",
+   "name": "EASTER BUNNY",
    "protein_group": "Vegan - turkey",
-   "ingredients": "Vegan Turkey, Cranberry, Sriracha, Vegetarian Stuffing, Cheddar",
-   "locations_count": 1,
-   "exclusive": true,
-   "exclusive_location": "Ike's Cafe (New Orleans), LA"
+   "ingredients": "Vegan Turkey, Cranberry, Stuffing, Sriracha, Cheddar",
+   "locations_count": 0,
+   "exclusive": false,
+   "limited_time": true,
+   "status": "unverified-current",
+   "note": "In the 8-item 'Holiday Sandwiches' category on 34 of 35 DoorDash store menus checked (CA, AZ, TX, NV, UT, CO; fetched Dec 2026), so a chain-wide seasonal item, not a New Orleans exclusive; not in the July 2026 store-menu pull.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-396732"
   },
   {
-   "number": "",
-   "name": "Mrs. Clause",
+   "number": "1225",
+   "name": "MRS. CLAUS",
    "protein_group": "Vegan - turkey",
-   "ingredients": "Vegan Turkey, Stuffing, Honey, American",
-   "locations_count": 1,
-   "exclusive": true,
-   "exclusive_location": "Ike's Cafe (New Orleans), LA"
+   "ingredients": "Vegan Turkey, Stuffing, Real Honey, American",
+   "locations_count": 0,
+   "exclusive": false,
+   "limited_time": true,
+   "status": "unverified-current",
+   "note": "In the 8-item 'Holiday Sandwiches' category on 34 of 35 DoorDash store menus checked (CA, AZ, TX, NV, UT, CO; fetched Dec 2026), so a chain-wide seasonal item, not a New Orleans exclusive; not in the July 2026 store-menu pull.",
+   "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-396732"
   },
   {
    "number": "965",
@@ -8513,6 +8525,6 @@
    "source": "https://page-service.doordash.com/store/ikes-love-&-sandwiches-1588493"
   }
  ],
- "exclusive_count": 544,
- "updated": "2026-12-09"
+ "exclusive_count": 540,
+ "updated": "2026-12-14"
 }
